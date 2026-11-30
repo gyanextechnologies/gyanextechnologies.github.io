@@ -1,0 +1,1211 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="GyaNex Technologies in Ranip, Ahmedabad offers laptop and desktop repair, RAM and SSD upgrades, Windows Server, networking, CCTV, printer support and laptop rental enquiries.">
+    <meta name="theme-color" content="#051336">
+    <meta property="og:title" content="GyaNex Technologies | Laptop & IT Solutions in Ahmedabad">
+    <meta property="og:description" content="Laptop hardware services, upgrades, business IT infrastructure and laptop rental enquiries in Ahmedabad.">
+    <meta property="og:type" content="website">
+    <title>GyaNex Technologies | Laptop Repair, IT Support & Laptop Rental in Ahmedabad</title>
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "ComputerRepair",
+      "name": "GyaNex Technologies",
+      "email": "gyanextechnologies@gmail.com",
+      "telephone": "+91-93160-18739",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "Block-03, 202, Ayodhya Apartment, near Balol Nagar Cross Road, Vijay Nagar, Ranip",
+        "addressLocality": "Ahmedabad",
+        "addressRegion": "Gujarat",
+        "postalCode": "382480",
+        "addressCountry": "IN"
+      },
+      "areaServed": {"@type": "City", "name": "Ahmedabad"}
+    }
+    </script>
+    <style>
+        :root {
+            --card-navy: #051336;
+            --card-royal: #0a2e73;
+            --card-blue: #0e56d8;
+            --logo-cyan: #00d4ff;
+            --logo-glow: rgba(0, 212, 255, 0.4);
+            --glass-surface: rgba(7, 24, 64, 0.74);
+            --glass-border: rgba(0, 212, 255, 0.32);
+            --text-white: #ffffff;
+            --text-soft: #cde4ff;
+            --gold: #fbbf24;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+            scroll-behavior: smooth;
+        }
+
+        body {
+            color: var(--text-white);
+            background: radial-gradient(circle at top right, #0e3b8c 0%, #051336 55%, #030b21 100%);
+            background-attachment: fixed;
+            line-height: 1.6;
+            overflow-x: hidden;
+            position: relative;
+        }
+
+        /* Fixed Watermark Logo in Background */
+        .bg-logo-watermark {
+            position: fixed;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            width: 520px;
+            max-width: 82vw;
+            height: 520px;
+            max-height: 82vw;
+            background-image: url('logo.png');
+            background-size: contain;
+            background-repeat: no-repeat;
+            background-position: center;
+            opacity: 0.07;
+            pointer-events: none;
+            z-index: 0;
+            filter: drop-shadow(0 0 35px rgba(0, 212, 255, 0.45));
+            animation: pulseLogo 10s ease-in-out infinite alternate;
+        }
+
+        .bg-circuit-grid {
+            position: fixed;
+            inset: 0;
+            background-image: 
+                linear-gradient(rgba(0, 212, 255, 0.04) 1px, transparent 1px),
+                linear-gradient(90deg, rgba(0, 212, 255, 0.04) 1px, transparent 1px);
+            background-size: 42px 42px;
+            pointer-events: none;
+            z-index: 0;
+        }
+
+        @keyframes pulseLogo {
+            0% { transform: translate(-50%, -50%) scale(0.96); opacity: 0.06; }
+            100% { transform: translate(-50%, -50%) scale(1.04); opacity: 0.10; }
+        }
+
+        header, section, footer, .floating-bar {
+            position: relative;
+            z-index: 2;
+        }
+
+        /* Sticky Glass Header + Mobile Menu */
+        header {
+            background: rgba(5, 19, 54, 0.9);
+            backdrop-filter: blur(14px);
+            padding: 14px 5%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            border-bottom: 1px solid var(--glass-border);
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+        }
+        .brand {
+            display: flex;
+            align-items: center;
+            gap: 14px;
+        }
+        .brand img {
+            height: 54px;
+            width: 54px;
+            object-fit: cover;
+            border-radius: 50%;
+            border: 2px solid var(--logo-cyan);
+            box-shadow: 0 0 14px var(--logo-glow);
+        }
+        .brand-text h1 {
+            font-size: 1.5rem;
+            color: #ffffff;
+            letter-spacing: 0.5px;
+        }
+        .brand-text h1 span {
+            color: var(--logo-cyan);
+        }
+        .brand-text p {
+            font-size: 0.72rem;
+            color: var(--logo-cyan);
+            font-weight: 700;
+            letter-spacing: 1px;
+        }
+        nav {
+            display: flex;
+            align-items: center;
+            gap: 24px;
+        }
+        nav a {
+            color: var(--text-white);
+            text-decoration: none;
+            font-weight: 600;
+            font-size: 0.95rem;
+            transition: 0.3s;
+        }
+        nav a:hover {
+            color: var(--logo-cyan);
+            text-shadow: 0 0 8px var(--logo-glow);
+        }
+        .menu-toggle {
+            display: none;
+            background: rgba(0, 212, 255, 0.15);
+            border: 1px solid var(--logo-cyan);
+            color: var(--logo-cyan);
+            font-size: 1.5rem;
+            padding: 4px 12px;
+            border-radius: 8px;
+            cursor: pointer;
+        }
+
+        /* Hero Section */
+        .hero {
+            min-height: 88vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            padding: 60px 20px;
+        }
+        .hero-top-badges {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 12px;
+            margin-bottom: 18px;
+        }
+        .hero-badge {
+            background: rgba(0, 212, 255, 0.14);
+            border: 1px solid var(--logo-cyan);
+            color: var(--logo-cyan);
+            padding: 6px 18px;
+            border-radius: 30px;
+            font-size: 0.85rem;
+            font-weight: 700;
+            letter-spacing: 1px;
+        }
+        .google-pill {
+            background: rgba(251, 191, 36, 0.15);
+            border: 1px solid var(--gold);
+            color: var(--gold);
+            padding: 6px 18px;
+            border-radius: 30px;
+            font-size: 0.85rem;
+            font-weight: 700;
+            text-decoration: none;
+            transition: 0.3s;
+        }
+        .google-pill:hover {
+            background: rgba(251, 191, 36, 0.25);
+        }
+        .hero-title {
+            font-size: 3.5rem;
+            font-weight: 800;
+            background: linear-gradient(90deg, #ffffff 0%, #99eeff 50%, #00d4ff 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            margin-bottom: 10px;
+            letter-spacing: 1px;
+        }
+        .hero-subtitle {
+            font-size: 1.5rem;
+            color: #e0f2fe;
+            margin-bottom: 14px;
+            font-weight: 600;
+        }
+        .hero-desc {
+            max-width: 720px;
+            color: var(--text-soft);
+            font-size: 1.08rem;
+            margin-bottom: 28px;
+        }
+        .tech-pills {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 10px;
+            margin-bottom: 35px;
+        }
+        .tech-pills span {
+            background: rgba(14, 86, 216, 0.35);
+            border: 1px solid rgba(0, 212, 255, 0.4);
+            color: #e0f2fe;
+            padding: 6px 16px;
+            border-radius: 20px;
+            font-size: 0.88rem;
+            font-weight: 600;
+            backdrop-filter: blur(6px);
+        }
+
+        /* User-Intent Action Hub */
+        .action-hub {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 16px;
+            width: 100%;
+            max-width: 980px;
+            background: var(--glass-surface);
+            backdrop-filter: blur(14px);
+            padding: 22px;
+            border-radius: 18px;
+            border: 1px solid var(--glass-border);
+            box-shadow: 0 12px 35px rgba(0, 0, 0, 0.45);
+        }
+        .action-card {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            text-decoration: none;
+            padding: 16px 14px;
+            border-radius: 12px;
+            transition: all 0.3s ease;
+            border: 1px solid rgba(255,255,255,0.12);
+        }
+        .action-card:hover {
+            transform: translateY(-5px) scale(1.02);
+            box-shadow: 0 10px 24px var(--logo-glow);
+        }
+        .action-card .intent-tag {
+            font-size: 0.72rem;
+            text-transform: uppercase;
+            letter-spacing: 0.8px;
+            opacity: 0.92;
+            margin-bottom: 4px;
+            font-weight: 700;
+        }
+        .action-card .btn-main {
+            font-size: 1.05rem;
+            font-weight: 800;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+        .act-call {
+            background: linear-gradient(135deg, #0096c7, #00d4ff);
+            color: #03112b;
+        }
+        .act-wa {
+            background: linear-gradient(135deg, #15803d, #25d366);
+            color: #ffffff;
+        }
+        .act-form {
+            background: linear-gradient(135deg, #0e56d8, #3b82f6);
+            color: #ffffff;
+        }
+        .act-insta {
+            background: linear-gradient(45deg, #f09433 0%, #e6683c 25%, #dc2743 50%, #cc2366 75%, #bc1888 100%);
+            color: #ffffff;
+        }
+
+        /* Common Section Layout */
+        .section {
+            padding: 75px 5%;
+            max-width: 1250px;
+            margin: auto;
+        }
+        .section-header {
+            text-align: center;
+            margin-bottom: 45px;
+        }
+        .section-header h2 {
+            font-size: 2.2rem;
+            color: #ffffff;
+            margin-bottom: 8px;
+        }
+        .section-header h2 span {
+            color: var(--logo-cyan);
+        }
+        .section-header p {
+            color: var(--text-soft);
+            font-size: 1rem;
+        }
+
+        /* Our Services: Cascading Dropdown + Circular Scroll */
+        .service-filter-bar {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            align-items: center;
+            gap: 16px;
+            margin-bottom: 35px;
+            background: var(--glass-surface);
+            backdrop-filter: blur(12px);
+            padding: 20px 26px;
+            border-radius: 16px;
+            border: 1px solid var(--glass-border);
+        }
+        .dropdown-group {
+            display: flex;
+            flex-direction: column;
+            min-width: 240px;
+        }
+        .dropdown-group label {
+            font-size: 0.78rem;
+            color: var(--logo-cyan);
+            font-weight: 700;
+            margin-bottom: 5px;
+            text-transform: uppercase;
+            letter-spacing: 0.6px;
+        }
+        .dropdown-group select {
+            background: #04102e;
+            color: #ffffff;
+            border: 1px solid var(--logo-cyan);
+            padding: 10px 14px;
+            border-radius: 8px;
+            font-size: 0.95rem;
+            outline: none;
+            cursor: pointer;
+        }
+        .selected-result-box {
+            background: rgba(0, 212, 255, 0.14);
+            border: 1px solid var(--logo-cyan);
+            padding: 11px 18px;
+            border-radius: 10px;
+            color: #ffffff;
+            font-size: 0.92rem;
+            display: flex;
+            align-items: center;
+            gap: 12px;
+        }
+        .selected-result-box a {
+            background: var(--logo-cyan);
+            color: #03112b;
+            padding: 7px 14px;
+            border-radius: 6px;
+            text-decoration: none;
+            font-weight: 800;
+            font-size: 0.85rem;
+        }
+
+        /* Round Continuous Scrolling Track */
+        .round-scroll-wrapper {
+            position: relative;
+            overflow: hidden;
+            padding: 22px 0;
+            mask-image: linear-gradient(to right, transparent, black 8%, black 92%, transparent);
+            -webkit-mask-image: linear-gradient(to right, transparent, black 8%, black 92%, transparent);
+        }
+        .round-scroll-track {
+            display: flex;
+            gap: 28px;
+            width: max-content;
+            animation: roundMarquee 32s linear infinite;
+        }
+        .round-scroll-wrapper:hover .round-scroll-track {
+            animation-play-state: paused;
+        }
+        @keyframes roundMarquee {
+            0% { transform: translateX(0); }
+            100% { transform: translateX(-50%); }
+        }
+
+        .round-service-node {
+            width: 255px;
+            height: 255px;
+            border-radius: 50%;
+            background: radial-gradient(circle at 30% 30%, rgba(14, 86, 216, 0.85), rgba(5, 19, 54, 0.95));
+            border: 2px solid var(--logo-cyan);
+            box-shadow: 0 0 24px rgba(0, 212, 255, 0.25), inset 0 0 18px rgba(0, 212, 255, 0.18);
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            padding: 24px;
+            transition: transform 0.35s ease, box-shadow 0.35s ease;
+            cursor: pointer;
+            flex-shrink: 0;
+            text-decoration: none;
+            color: #ffffff;
+        }
+        .round-service-node:hover {
+            transform: scale(1.08);
+            box-shadow: 0 0 36px rgba(0, 212, 255, 0.65);
+            border-color: #ffffff;
+        }
+        .round-service-node .srv-icon {
+            font-size: 2.2rem;
+            margin-bottom: 8px;
+        }
+        .round-service-node h3 {
+            font-size: 1.02rem;
+            color: #ffffff;
+            margin-bottom: 8px;
+            line-height: 1.25;
+        }
+        .round-service-node ul {
+            list-style: none;
+            font-size: 0.78rem;
+            color: #bae6fd;
+        }
+        .round-service-node ul li {
+            margin: 2px 0;
+        }
+
+        /* Why Choose Us */
+        .why-grid {
+             display: grid;
+             grid-template-columns: repeat(6, minmax(0, 1fr));
+             gap: 22px;
+        }
+        .why-card:nth-child(1) { grid-column: 2 / span 2; }
+        .why-card:nth-child(2) { grid-column: 4 / span 2; }
+        .why-card:nth-child(3) { grid-column: 1 / span 2; }
+        .why-card:nth-child(4) { grid-column: 3 / span 2; }
+        .why-card:nth-child(5) { grid-column: 5 / span 2; }
+        .why-card {
+            background: var(--glass-surface);
+            backdrop-filter: blur(12px);
+            border: 1px solid var(--glass-border);
+            border-radius: 16px;
+            padding: 28px 20px;
+            text-align: center;
+            transition: all 0.3s ease;
+            position: relative;
+            overflow: hidden;
+        }
+        .why-card::before {
+            content: "";
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 4px;
+            background: linear-gradient(90deg, var(--card-blue), var(--logo-cyan));
+        }
+        .why-card:hover {
+            transform: translateY(-6px);
+            border-color: var(--logo-cyan);
+            box-shadow: 0 12px 28px rgba(0, 212, 255, 0.25);
+        }
+        .why-emoji {
+            font-size: 2.8rem;
+            margin-bottom: 14px;
+            display: inline-block;
+            background: rgba(0, 212, 255, 0.15);
+            width: 74px;
+            height: 74px;
+            line-height: 74px;
+            border-radius: 50%;
+            border: 1px solid rgba(0, 212, 255, 0.4);
+        }
+        .why-card h3 {
+            color: var(--logo-cyan);
+            font-size: 1.12rem;
+            margin-bottom: 8px;
+        }
+        .why-card p {
+            color: var(--text-soft);
+            font-size: 0.92rem;
+        }
+
+        /* Verified Google Reviews & Trust Section */
+        .google-summary-card {
+            background: linear-gradient(135deg, rgba(14, 86, 216, 0.32), rgba(5, 19, 54, 0.88));
+            border: 1px solid var(--logo-cyan);
+            border-radius: 18px;
+            padding: 28px;
+            margin-bottom: 32px;
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-between;
+            align-items: center;
+            gap: 20px;
+            backdrop-filter: blur(12px);
+        }
+        .google-score-box {
+            display: flex;
+            align-items: center;
+            gap: 18px;
+        }
+        .g-badge-circle {
+            width: 64px;
+            height: 64px;
+            border-radius: 50%;
+            background: #ffffff;
+            color: #051336;
+            font-size: 2rem;
+            font-weight: 900;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            box-shadow: 0 0 20px rgba(255, 255, 255, 0.35);
+        }
+        .google-score-text h3 {
+            font-size: 1.4rem;
+            color: #ffffff;
+        }
+        .google-score-text .stars {
+            color: var(--gold);
+            font-size: 1.25rem;
+            letter-spacing: 2px;
+        }
+        .google-score-text p {
+            color: var(--text-soft);
+            font-size: 0.92rem;
+        }
+        .google-btn-group {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 12px;
+        }
+        .btn-google {
+            background: #ffffff;
+            color: #051336;
+            padding: 12px 22px;
+            border-radius: 10px;
+            text-decoration: none;
+            font-weight: 800;
+            font-size: 0.95rem;
+            transition: 0.3s;
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+        }
+        .btn-google:hover {
+            background: var(--logo-cyan);
+            transform: translateY(-2px);
+        }
+        .btn-google-outline {
+            background: rgba(0, 212, 255, 0.14);
+            border: 1px solid var(--logo-cyan);
+            color: #ffffff;
+            padding: 12px 22px;
+            border-radius: 10px;
+            text-decoration: none;
+            font-weight: 700;
+            font-size: 0.95rem;
+            transition: 0.3s;
+        }
+        .btn-google-outline:hover {
+            background: rgba(0, 212, 255, 0.28);
+        }
+
+        .reviews-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(290px, 1fr));
+            gap: 22px;
+        }
+        .review-card {
+            background: var(--glass-surface);
+            backdrop-filter: blur(12px);
+            border: 1px solid var(--glass-border);
+            border-radius: 16px;
+            padding: 26px;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+            transition: transform 0.3s ease;
+        }
+        .review-card:hover {
+            transform: translateY(-5px);
+            border-color: var(--logo-cyan);
+        }
+        .review-top {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 12px;
+        }
+        .review-stars {
+            color: var(--gold);
+            font-size: 1.1rem;
+            letter-spacing: 2px;
+        }
+        .verified-tag {
+            background: rgba(34, 197, 94, 0.18);
+            border: 1px solid rgba(34, 197, 94, 0.5);
+            color: #86efac;
+            font-size: 0.72rem;
+            font-weight: 700;
+            padding: 3px 10px;
+            border-radius: 20px;
+        }
+        .review-text {
+            color: #f0f7ff;
+            font-size: 1rem;
+            font-style: italic;
+            margin-bottom: 16px;
+        }
+        .reviewer-meta {
+            border-top: 1px solid rgba(255, 255, 255, 0.1);
+            padding-top: 12px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            font-size: 0.85rem;
+            color: var(--text-soft);
+        }
+        .reviewer-meta strong {
+            color: var(--logo-cyan);
+        }
+
+        /* Contact Section with Embedded Map */
+        .contact-box {
+            background: var(--glass-surface);
+            backdrop-filter: blur(14px);
+            border: 1px solid var(--glass-border);
+            border-radius: 18px;
+            padding: 35px;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(290px, 1fr));
+            gap: 30px;
+        }
+        .contact-details h3 {
+            font-size: 1.5rem;
+            color: #ffffff;
+        }
+        .contact-details .subtitle {
+            color: var(--logo-cyan);
+            font-weight: 600;
+            margin-bottom: 18px;
+            display: block;
+        }
+        .c-row {
+            margin-bottom: 12px;
+            font-size: 0.98rem;
+            color: #e2e8f0;
+        }
+        .c-row a {
+            color: var(--logo-cyan);
+            text-decoration: none;
+            font-weight: 600;
+        }
+        .contact-cta {
+             display: grid;
+             grid-template-columns: repeat(3, minmax(0, 1fr));
+             justify-content: center;
+             gap: 14px;
+        }
+        .contact-buttons-only {
+             display: block;
+             max-width: 900px;
+             margin: 0 auto;
+             padding: 28px;
+        }
+        .contact-buttons-only .contact-cta a {
+             display: flex;
+             align-items: center;
+             justify-content: center;
+             min-height: 58px;
+        }
+        .contact-cta a {
+            text-decoration: none;
+            padding: 13px 20px;
+            border-radius: 10px;
+            font-weight: 700;
+            text-align: center;
+            transition: 0.3s;
+        }
+        .map-embed {
+            margin-top: 25px;
+            border-radius: 14px;
+            overflow: hidden;
+            border: 1px solid var(--glass-border);
+            grid-column: 1 / -1;
+        }
+        .map-embed iframe {
+            width: 100%;
+            height: 260px;
+            border: 0;
+            display: block;
+        }
+
+        /* Floating Quick Action Bar */
+        .floating-bar {
+            position: fixed;
+            bottom: 20px;
+            right: 20px;
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+            z-index: 999;
+        }
+        .float-btn {
+            padding: 12px 18px;
+            border-radius: 50px;
+            text-decoration: none;
+            font-weight: 700;
+            font-size: 0.9rem;
+            box-shadow: 0 4px 16px rgba(0,0,0,0.45);
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        footer {
+            background: rgba(3, 11, 33, 0.92);
+            border-top: 1px solid var(--glass-border);
+            text-align: center;
+            padding: 25px 15px;
+            color: var(--text-soft);
+            font-size: 0.9rem;
+        }
+        footer a {
+            color: var(--logo-cyan);
+            text-decoration: none;
+        }
+
+        @media (max-width: 820px) {
+            .menu-toggle { display: block; }
+            nav {
+                display: none;
+                flex-direction: column;
+                position: absolute;
+                top: 100%;
+                left: 0;
+                width: 100%;
+                background: rgba(5, 19, 54, 0.98);
+                padding: 20px;
+                border-bottom: 1px solid var(--glass-border);
+                gap: 16px;
+            }
+            nav.open { display: flex; }
+            .hero-title { font-size: 2.3rem; }
+            .round-service-node { width: 225px; height: 225px; }
+        }
+    
+        /* Refinements: keep the original navy/cyan identity, improve readability and motion accessibility */
+        .bg-logo-watermark { opacity: 0.035; animation: none; }
+        .bg-circuit-grid {
+            background-image:
+              linear-gradient(rgba(0, 212, 255, 0.025) 1px, transparent 1px),
+              linear-gradient(90deg, rgba(0, 212, 255, 0.025) 1px, transparent 1px);
+        }
+        .round-scroll-track { animation-duration: 46s; }
+        .round-service-node { box-shadow: 0 8px 24px rgba(0,0,0,.22), inset 0 0 18px rgba(0,212,255,.12); }
+        .round-service-node:hover { transform: translateY(-4px); }
+        .rental-section {
+            max-width: 1150px; margin: 24px auto; padding: 34px 5%;
+            border: 1px solid var(--glass-border); border-radius: 20px;
+            background: linear-gradient(135deg, rgba(14,86,216,.30), rgba(5,19,54,.88));
+            box-shadow: 0 14px 38px rgba(0,0,0,.20);
+            display: grid; grid-template-columns: 1.4fr 1fr; gap: 28px; align-items: center;
+        }
+        .rental-section h2 { color: #fff; font-size: 1.8rem; margin-bottom: 10px; }
+        .rental-section p { color: var(--text-soft); margin-bottom: 16px; }
+        .rental-points { display: flex; flex-wrap: wrap; gap: 9px; margin: 14px 0 18px; }
+        .rental-points span { color: #e8f7ff; border: 1px solid rgba(0,212,255,.3); background: rgba(0,212,255,.08); border-radius: 20px; padding: 6px 11px; font-size: .82rem; }
+        .rental-cta { display: inline-flex; align-items: center; justify-content: center; padding: 13px 18px; border-radius: 9px; background: linear-gradient(135deg,#15803d,#25d366); color: #fff; font-weight: 800; text-decoration: none; }
+        .rental-note { color: #b8d2ed; font-size: .82rem; border-left: 3px solid var(--logo-cyan); padding: 10px 13px; background: rgba(0,0,0,.14); border-radius: 0 8px 8px 0; }
+        .review-info {
+            background: var(--glass-surface); border: 1px solid var(--glass-border);
+            border-radius: 16px; padding: 26px; color: var(--text-soft);
+            display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 18px;
+        }
+        .review-info h3 { color: #fff; margin-bottom: 7px; }
+        .review-info p { max-width: 620px; }
+        a:focus-visible, button:focus-visible, select:focus-visible {
+            outline: 3px solid #fff; outline-offset: 3px;
+        }
+        @media (max-width: 820px) {
+            .rental-section { grid-template-columns: 1fr; margin: 18px 14px; }
+            .rental-section h2 { font-size: 1.5rem; }
+        }
+        @media (prefers-reduced-motion: reduce) {
+            *, *::before, *::after { scroll-behavior: auto !important; animation-duration: .01ms !important; animation-iteration-count: 1 !important; transition-duration: .01ms !important; }
+        }
+
+    
+        /* Requested layout refinements */
+        .hero-top-badges { justify-content: flex-start; }
+        .quick-contact-section { padding-top: 34px; padding-bottom: 34px; }
+        .quick-contact-section .section-header { margin-bottom: 18px; }
+        .quick-contact-section .action-hub {
+            max-width: 1040px; margin: 0 auto;
+            grid-template-columns: repeat(4, minmax(0, 1fr));
+            gap: 12px;
+        }
+        .quick-contact-section .action-card {
+            min-height: 105px; padding: 14px 13px;
+            border-radius: 13px; justify-content: center;
+        }
+        .quick-contact-section .intent-tag { font-size: .76rem; }
+        .quick-contact-section .btn-main { font-size: .9rem; }
+        .rental-section.rental-compact {
+            max-width: 1040px; margin: 22px auto; padding: 22px 26px;
+            grid-template-columns: 1.5fr 1fr; gap: 22px;
+            border-radius: 15px;
+        }
+        .rental-compact .rental-kicker {
+            display: inline-block; color: var(--logo-cyan); font-size: .74rem;
+            font-weight: 800; letter-spacing: 1px; margin-bottom: 7px;
+        }
+        .rental-compact h2 { font-size: 1.35rem; margin: 0 0 7px; }
+        .rental-compact p { font-size: .88rem; margin: 0 0 10px; }
+        .rental-compact .rental-points { margin: 8px 0 0; gap: 7px; }
+        .rental-compact .rental-points span { padding: 4px 9px; font-size: .75rem; }
+        .rental-side { display: flex; flex-direction: column; gap: 10px; align-items: stretch; }
+        .rental-compact .rental-note { font-size: .76rem; padding: 8px 11px; }
+        .rental-compact .rental-cta { padding: 10px 14px; font-size: .86rem; }
+        .contact-cta .btn-google { padding: 10px 15px; font-size: .86rem; }
+        @media(max-width: 820px) {
+            .quick-contact-section .action-hub { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+            .rental-section.rental-compact { grid-template-columns: 1fr; margin: 16px 14px; padding: 18px; }
+        }
+        @media(max-width: 480px) {
+            .quick-contact-section .action-hub { grid-template-columns: 1fr 1fr; gap: 8px; }
+            .quick-contact-section .action-card { min-height: 96px; padding: 11px 8px; }
+            .quick-contact-section .btn-main { font-size: .78rem; }
+        }
+
+    </style>
+</head>
+<body>
+
+    <div class="bg-circuit-grid"></div>
+    <div class="bg-logo-watermark"></div>
+
+    <header>
+        <div class="brand">
+            <img src="logo.png" alt="GyaNex Technologies" onerror="this.style.display='none'">
+            <div class="brand-text">
+                <h1>GyaNex <span>Technologies</span></h1>
+                <p>FAST • RELIABLE • PROFESSIONAL IT SUPPORT</p>
+            </div>
+        </div>
+        <button class="menu-toggle" onclick="toggleMenu()" aria-label="Toggle Menu" aria-expanded="false" aria-controls="mainNav">☰</button>
+        <nav id="mainNav">
+            <a href="#home" onclick="closeMenu()">Home</a>
+            <a href="#services" onclick="closeMenu()">Our Services</a>
+            <a href="#laptop-rental" onclick="closeMenu()">Laptop Rental</a>
+            <a href="#why-us" onclick="closeMenu()">Why Choose Us</a>
+            <a href="#reviews" onclick="closeMenu()">Google Reviews</a>
+            <a href="#contact" onclick="closeMenu()">Contact</a>
+        </nav>
+    </header>
+
+    <section class="hero" id="home">
+        <div class="hero-top-badges">
+            <span class="hero-badge">🌐 FOR HOME | FOR OFFICE | FOR BUSINESS</span>
+        </div>
+        <h1 class="hero-title">GyaNex Technologies</h1>
+        <div class="hero-subtitle">One Call, All IT Solutions!</div>
+        <p class="hero-desc">
+            Your Technology Support Partner in Ahmedabad — from laptop and desktop hardware repair and RAM/SSD upgrades to business infrastructure, servers, networking and CCTV solutions. Ask us about laptop rentals too!
+        </p>
+
+        <div class="tech-pills">
+            <span>💻 Laptop Repair & Upgrade</span>
+            <span>☁️ Microsoft 365</span>
+            <span>🖥️ Windows Server</span>
+            <span>🌐 Networking</span>
+            <span>📹 CCTV</span>
+            <span>🔒 Firewall</span>
+            <span>🛠️ Business AMC</span>
+            <span>💼 Laptop Rental</span>
+        </div>
+
+
+    </section>
+
+    <section class="section" id="services">
+        <div class="section-header">
+            <h2>Our <span>IT Services</span></h2>
+            <p>Select a Main Service & Sub-Category from the dropdown or click any rotating service circle to book on WhatsApp</p>
+        </div>
+
+        <div class="service-filter-bar">
+            <div class="dropdown-group">
+                <label for="mainService">1. Select Main Service</label>
+                <select id="mainService" onchange="updateSubCategories()">
+                    <option value="all">-- All IT Services --</option>
+                    <option value="laptop">💻 Laptop & Desktop Repair</option>
+                    <option value="hardware">🖥️ Hardware Solutions</option>
+                    <option value="network">🌐 Networking & Server</option>
+                    <option value="cctv">📹 CCTV & Security</option>
+                    <option value="printer">🖨️ Printer Services</option>
+                    <option value="virus">🛡️ Virus & Malware Removal</option>
+                    <option value="data">💾 Data Recovery & Backup</option>
+                    <option value="os">⚙️ OS & Software Setup</option>
+                    <option value="amc">🤝 AMC & Cloud Support</option>
+                    <option value="rental">💼 Laptop Rental</option>
+                </select>
+            </div>
+
+            <div class="dropdown-group">
+                <label for="subCategory">2. Select Sub-Category</label>
+                <select id="subCategory" onchange="updateSelectedInfo()">
+                    <option value="All Sub-Categories">Select a Main Service first</option>
+                </select>
+            </div>
+
+            <div class="selected-result-box" id="selectionOutput">
+                <span>Selected: <strong>All IT Services</strong></span>
+                <a href="https://wa.me/917046119108?text=Hello%20GyaNex%20Technologies,%20I%20would%20like%20to%20inquire%20about%20IT%20Services." target="_blank" rel="noopener noreferrer">Book on WhatsApp</a>
+            </div>
+        </div>
+
+        <div class="round-scroll-wrapper">
+            <div class="round-scroll-track" id="roundTrack">
+                <a class="round-service-node" href="https://wa.me/917046119108?text=Hello%20GyaNex%20Technologies,%20I%20need%20help%20with%20Laptop%20%26%20Desktop%20Repair." target="_blank" rel="noopener noreferrer">
+                    <div class="srv-icon">💻</div>
+                    <h3>Laptop & Desktop Repair</h3>
+                    <ul>
+                        <li>Hardware Repair</li>
+                        <li>Troubleshooting</li>
+                        <li>Performance Boost</li>
+                    </ul>
+                </a>
+                <a class="round-service-node" href="https://wa.me/917046119108?text=Hello%20GyaNex%20Technologies,%20I%20am%20looking%20for%20Hardware%20Solutions%20or%20Upgrades." target="_blank" rel="noopener noreferrer">
+                    <div class="srv-icon">🖥️</div>
+                    <h3>Hardware Solutions</h3>
+                    <ul>
+                        <li>Laptop & PC Sales</li>
+                        <li>RAM / SSD Upgrades</li>
+                        <li>Custom PC Build</li>
+                    </ul>
+                </a>
+                <a class="round-service-node" href="https://wa.me/917046119108?text=Hello%20GyaNex%20Technologies,%20I%20need%20Networking%20or%20Server%20Support." target="_blank" rel="noopener noreferrer">
+                    <div class="srv-icon">🌐</div>
+                    <h3>Networking Solutions</h3>
+                    <ul>
+                        <li>Wi-Fi & LAN/WAN</li>
+                        <li>Windows Server</li>
+                        <li>Firewall Security</li>
+                    </ul>
+                </a>
+                <a class="round-service-node" href="https://wa.me/917046119108?text=Hello%20GyaNex%20Technologies,%20I%20want%20to%20inquire%20about%20CCTV%20Installation." target="_blank" rel="noopener noreferrer">
+                    <div class="srv-icon">📹</div>
+                    <h3>CCTV Solutions</h3>
+                    <ul>
+                        <li>CCTV Installation</li>
+                        <li>Mobile Remote View</li>
+                        <li>AMC & Maintenance</li>
+                    </ul>
+                </a>
+                <a class="round-service-node" href="https://wa.me/917046119108?text=Hello%20GyaNex%20Technologies,%20I%20need%20Printer%20Setup%20or%20Repair." target="_blank" rel="noopener noreferrer">
+                    <div class="srv-icon">🖨️</div>
+                    <h3>Printer Services</h3>
+                    <ul>
+                        <li>Printer Setup</li>
+                        <li>Driver Installation</li>
+                        <li>Repair & AMC</li>
+                    </ul>
+                </a>
+                <a class="round-service-node" href="https://wa.me/917046119108?text=Hello%20GyaNex%20Technologies,%20I%20need%20Virus%20%26%20Malware%20Removal." target="_blank" rel="noopener noreferrer">
+                    <div class="srv-icon">🛡️</div>
+                    <h3>Virus & Malware Removal</h3>
+                    <ul>
+                        <li>Deep Virus Cleaning</li>
+                        <li>System Protection</li>
+                        <li>Speed Optimization</li>
+                    </ul>
+                </a>
+                <a class="round-service-node" href="https://wa.me/917046119108?text=Hello%20GyaNex%20Technologies,%20I%20need%20Data%20Recovery%20%26%20Backup%20help." target="_blank" rel="noopener noreferrer">
+                    <div class="srv-icon">💾</div>
+                    <h3>Data Recovery & Backup</h3>
+                    <ul>
+                        <li>Hard Disk Recovery</li>
+                        <li>Cloud & Local Backup</li>
+                        <li>Safe Data Transfer</li>
+                    </ul>
+                </a>
+                <a class="round-service-node" href="https://wa.me/917046119108?text=Hello%20GyaNex%20Technologies,%20I%20want%20details%20about%20Microsoft%20365%20%26%20Business%20AMC." target="_blank" rel="noopener noreferrer">
+                    <div class="srv-icon">☁️</div>
+                    <h3>Microsoft 365 & AMC</h3>
+                    <ul>
+                        <li>Business AMC Plans</li>
+                        <li>Microsoft 365 Setup</li>
+                        <li>On-Site & Remote Help</li>
+                    </ul>
+                </a>
+            </div>
+        </div>
+    </section>
+
+
+    <section class="section quick-contact-section" id="quick-contact">
+        <div class="section-header">
+            <h2>Need Help? <span>Contact Us</span></h2>
+            <p>Choose the easiest way to connect with GyaNex Technologies.</p>
+        </div>
+        <div class="action-hub">
+            <a href="tel:+919316018739" class="action-card act-call">
+                <span class="intent-tag">⚡ Urgent IT Help</span>
+                <span class="btn-main">📞 Call: 93160 18739</span>
+            </a>
+            <a href="https://wa.me/917046119108?text=Hello%20GyaNex%20Technologies,%20I%20need%20IT%20support." target="_blank" rel="noopener noreferrer" class="action-card act-wa">
+                <span class="intent-tag">💬 Instant Chat & Quote</span>
+                <span class="btn-main">WhatsApp: 70461 19108</span>
+            </a>
+            <a href="https://docs.google.com/forms/d/e/1FAIpQLSeZQHyvcn3uMnhk3pPOi19Z44s_HoKtO_LjbCqyu_Slin0fqA/viewform" target="_blank" rel="noopener noreferrer" class="action-card act-form">
+                <span class="intent-tag">📅 Book an Engineer Visit</span>
+                <span class="btn-main">📋 Book a Visit</span>
+            </a>
+            <a href="https://www.instagram.com/gyanex_technologies?evlk=a2czbmZ6aXJtYm13" target="_blank" rel="noopener noreferrer" class="action-card act-insta">
+                <span class="intent-tag">📸 Latest Work & Updates</span>
+                <span class="btn-main">Instagram Profile</span>
+            </a>
+        </div>
+    </section>
+
+    <section class="rental-section rental-compact" id="laptop-rental" aria-labelledby="rental-title">
+        <div class="rental-main">
+            <span class="rental-kicker">💼 LAPTOP RENTAL</span>
+            <h2 id="rental-title">Laptop Rental Enquiries</h2>
+            <p>Need laptops for office, projects or temporary staff? Share your requirements with us.</p>
+            <div class="rental-points">
+                <span>Office & business</span><span>Short / long term</span><span>Multiple devices</span>
+            </div>
+        </div>
+        <div class="rental-side">
+            <div class="rental-note"><strong>For a quotation, share:</strong><br>Configuration · Quantity · Rental period · Location</div>
+            <a class="rental-cta" href="https://wa.me/917046119108?text=Hello%20GyaNex%20Technologies%2C%20I%20want%20to%20enquire%20about%20laptop%20rental.%20Please%20share%20availability%20and%20charges." target="_blank" rel="noopener noreferrer">Enquire on WhatsApp ↗</a>
+        </div>
+    </section>
+
+    <section class="section" id="why-us">
+        <div class="section-header">
+            <h2>Why <span>Choose Us?</span></h2>
+            <p>Delivering dependable technology solutions with transparency and speed across Ahmedabad</p>
+        </div>
+
+        <div class="why-grid">
+            <div class="why-card">
+                <div class="why-emoji">⚡</div>
+                <h3>Fast Service</h3>
+                <p>We discuss the urgency and arrange remote or on-site support subject to availability.</p>
+            </div>
+            <div class="why-card">
+                <div class="why-emoji">🛡️</div>
+                <h3>Reliable & Secure</h3>
+                <p>We handle device and business information carefully and discuss data-related work with you.</p>
+            </div>
+            <div class="why-card">
+                <div class="why-emoji">👨‍💻</div>
+                <h3>Expert Technicians</h3>
+                <p>Support enquiries for Windows Server, Microsoft 365, CCTV and hardware diagnostics.</p>
+            </div>
+            <div class="why-card">
+                <div class="why-emoji">💰</div>
+                <h3>Affordable Pricing</h3>
+                <p>Transparent, budget-friendly quotes with zero hidden charges for home and business users.</p>
+            </div>
+            <div class="why-card">
+                <div class="why-emoji">⭐</div>
+                <h3>Customer Feedback</h3>
+                <p>Read current customer feedback and ratings directly on our Google Business Profile.</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="section" id="reviews">
+        <div class="section-header">
+            <h2>Customer <span>Reviews</span></h2>
+            <p>Read the latest customer feedback directly on our Google Business Profile.</p>
+        </div>
+        <div class="review-info">
+            <div>
+                <h3>Real feedback, directly from Google</h3>
+                <p>Visit our Google Business Profile to check the current rating, review count and customer comments. We have removed sample review text from this page so that only genuine, verifiable feedback is shown.</p>
+            </div>
+            <div class="google-btn-group">
+                <a href="https://maps.google.com/maps?cid=1908531177136248632" target="_blank" rel="noopener noreferrer" class="btn-google">View Google Profile ↗</a>
+                <a href="https://g.page/r/CTjX9mf-dnwaEBM/review?cid=1908531177136248632" target="_blank" rel="noopener noreferrer" class="btn-google-outline">Write a Review ↗</a>
+            </div>
+        </div>
+    </section>
+
+    <section class="section" id="contact">
+        <div class="section-header">
+            <h2>Get In <span>Touch</span></h2>
+            <p>Choose your preferred way to connect with GyaNex Technologies.</p>
+        </div>
+        <div class="contact-box contact-buttons-only">
+            <div class="contact-cta">
+                <a href="tel:+919316018739" class="act-call">📞 Call Us</a>
+                <a href="https://wa.me/917046119108?text=Hello%20GyaNex%20Technologies,%20I%20need%20IT%20support." target="_blank" rel="noopener noreferrer" class="act-wa">💬 WhatsApp Chat</a>
+                <a href="mailto:gyanextechnologies@gmail.com" class="act-form">✉️ Email Us</a>
+                <a href="https://www.instagram.com/gyanex_technologies?evlk=a2czbmZ6aXJtYm13" target="_blank" rel="noopener noreferrer" class="act-insta">📸 Instagram</a>
+                <a href="https://docs.google.com/forms/d/e/1FAIpQLSeZQHyvcn3uMnhk3pPOi19Z44s_HoKtO_LjbCqyu_Slin0fqA/viewform" target="_blank" rel="noopener noreferrer" class="btn-google">📋 Book a Visit</a>
+                <a href="https://maps.google.com/maps?cid=1908531177136248632" target="_blank" rel="noopener noreferrer" class="btn-google-outline">📍 Get Directions</a>
+            </div>
+        </div>
+    </section>
+
+    <div class="floating-bar">
+        <a href="tel:+919316018739" class="float-btn act-call">📞 Call Now</a>
+        <a href="https://wa.me/917046119108?text=Hello%20GyaNex%20Technologies,%20I%20need%20IT%20support." target="_blank" rel="noopener noreferrer" class="float-btn act-wa">💬 WhatsApp</a>
+    </div>
+
+    <footer>
+        <p>Thank you for choosing <strong>GyaNex Technologies</strong></p>
+        <p>&copy; 2026 GyaNex Technologies. All Rights Reserved.</p>
+    </footer>
+
+    <script>
+        function toggleMenu() {
+            const nav = document.getElementById('mainNav');
+            const isOpen = nav.classList.toggle('open');
+            document.querySelector('.menu-toggle').setAttribute('aria-expanded', String(isOpen));
+        }
+        function closeMenu() {
+            document.getElementById('mainNav').classList.remove('open');
+            document.querySelector('.menu-toggle').setAttribute('aria-expanded', 'false');
+        }
+
+        const yearNode = document.getElementById('currentYear');
+        if (yearNode) yearNode.textContent = new Date().getFullYear();
+
+        const track = document.getElementById('roundTrack');
+        track.innerHTML += track.innerHTML;
+
+        const serviceData = {
+            laptop: ["Troubleshooting", "Hardware Repair", "Software Solutions", "Performance Boost"],
+            hardware: ["Desktop & Laptop Sales", "Hardware Upgrades (RAM/SSD)", "Genuine Spare Parts", "Custom PC Build"],
+            network: ["Network Setup", "Wi-Fi Installation", "LAN/WAN & Windows Server", "Firewall & Troubleshooting"],
+            cctv: ["CCTV Camera Installation", "Remote Mobile Monitoring", "CCTV AMC & Maintenance", "Security Consultation"],
+            printer: ["Printer Setup", "Driver Installation", "Printer Troubleshooting", "Printer AMC & Support"],
+            virus: ["Virus & Malware Removal", "System Protection", "Data Safety", "Speed Optimization"],
+            data: ["Data Recovery", "Data Backup Solutions", "Hard Disk Recovery", "Data Transfer"],
+            os: ["Windows OS Installation", "Software Installation", "Driver Update", "Complete System Setup"],
+            amc: ["Annual Maintenance Contract (AMC)", "Microsoft 365 & Cloud", "On-Site Visit (Ahmedabad)", "Remote IT Assistance"],
+            rental: ["Business Laptop Rental", "Short-Term Rental Enquiry", "Long-Term Rental Enquiry", "Share Configuration & Quantity"]
+        };
+
+        function updateSubCategories() {
+            const mainSelect = document.getElementById('mainService');
+            const subSelect = document.getElementById('subCategory');
+            const val = mainSelect.value;
+
+            subSelect.innerHTML = '';
+            if (val === 'all') {
+                subSelect.innerHTML = '<option value="All Sub-Categories">All Sub-Categories</option>';
+            } else {
+                serviceData[val].forEach(sub => {
+                    const opt = document.createElement('option');
+                    opt.value = sub;
+                    opt.textContent = sub;
+                    subSelect.appendChild(opt);
+                });
+            }
+            updateSelectedInfo();
+        }
+
+        function updateSelectedInfo() {
+            const mainText = document.getElementById('mainService').options[document.getElementById('mainService').selectedIndex].text.replace('-- ', '').replace(' --', '');
+            const subText = document.getElementById('subCategory').value;
+            const output = document.getElementById('selectionOutput');
+            const msg = encodeURIComponent(`Hello GyaNex Technologies, I am interested in ${mainText} - ${subText}.`);
+            output.innerHTML = `
+                <span>Selected: <strong>${mainText}</strong> (${subText})</span>
+                <a href="https://wa.me/917046119108?text=${msg}" target="_blank" rel="noopener noreferrer">Book Now</a>
+            `;
+        }
+    </script>
+
+</body>
+</html>
